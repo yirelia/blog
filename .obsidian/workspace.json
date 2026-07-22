@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "793e35d0893c80f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a22eb5c665c789b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37987fcb20a2121f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "electron-fastapi-vue3-desktop-delivery"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2f9e9f700aefda53",
+    "type": "split",
+    "children": [
+      {
+        "id": "c276fc2fb0219b34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "05623eef3f962c07",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "d26b218cd0751789",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "71cc2bee3af8834f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e97d4384e806e635",
+    "type": "split",
+    "children": [
+      {
+        "id": "248f65b5da3ea54b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ba8101348fac3e3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "electron-fastapi-vue3-desktop-delivery 的反向链接列表"
+            }
+          },
+          {
+            "id": "33a0563ead6c525f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "electron-fastapi-vue3-desktop-delivery 的出链列表"
+            }
+          },
+          {
+            "id": "74d721e055bc2964",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9922bb9c4504d05d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "3c2eac2e7cb3dc96",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "electron-fastapi-vue3-desktop-delivery 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "37987fcb20a2121f",
+  "lastOpenFiles": [
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.a2821906922b",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.594d7dd45b96",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.d902e806d792",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.fd47610c88d2",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.76c3b2fb4bb1",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.a61fd998b700",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.440c3cd4b424",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.b0eb8ea104f1",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.001628aa486c",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.496010fd9310",
+    "source/_posts/electron/electron-fastapi-vue3-desktop-delivery.md.tmp.3892.0281f5f7a2d7"
+  ]
+}
